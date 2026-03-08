@@ -1,0 +1,9 @@
+{
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "ollama/llama3.2:1b"
+      }
+    }
+  }
+}
